@@ -512,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0223-rectangle-area](https://github.com/gurunawab/DSA-Practice/tree/master/0223-rectangle-area) |
 | [0233-number-of-digit-one](https://github.com/gurunawab/DSA-Practice/tree/master/0233-number-of-digit-one) |
 | [0292-nim-game](https://github.com/gurunawab/DSA-Practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/gurunawab/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/gurunawab/DSA-Practice/tree/master/0371-sum-of-two-integers) |
 | [0380-insert-delete-getrandom-o1](https://github.com/gurunawab/DSA-Practice/tree/master/0380-insert-delete-getrandom-o1) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gurunawab/DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1458,6 +1459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/gurunawab/DSA-Practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/gurunawab/DSA-Practice/tree/master/0319-bulb-switcher) |
 ## Impartial Game
 |  |
 | ------- |
